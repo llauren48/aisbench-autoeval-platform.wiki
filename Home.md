@@ -1,40 +1,5 @@
 
-<!--.font0
-	{color:#000000;
-	font-size:11.0pt;
-	font-family:宋体;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-left:1px;
-	padding-right:1px;
-	mso-ignore:padding;
-	color:#000000;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:宋体;
-	mso-generic-font-family:auto;
-	mso-font-charset:134;
-	mso-number-format:General;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	text-align:general;
-	vertical-align:middle;
-	white-space:nowrap;
-	mso-rotate:0;
-	mso-protection:locked visible;}
--->
-</style>
-</head>
-<body>
-<!--StartFragment-->
+
 
 序号 | 分组 | 字段名 | 中文含义 | 指标类型 | 统计粒度 | 有数据评测集数 | 评测集总数 | 面板位置 | 备注 |  
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -79,8 +44,3 @@ td
 39 | NEXUS | nexus_runtime_error_by_env | 按环境归因运行时错误 | 分组比率 | env | 25 | 25 | R12C1 | 名称截断推断 |  
 40 | NEXUS | nexus_exit_status | NEXUS 退出状态 | 状态 | case | 13 | 25 | R9C3 |   |  
 
-
-<!--EndFragment-->
-</body>
-
-</html>
